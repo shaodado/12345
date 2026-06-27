@@ -6,6 +6,5 @@ public class w1{
 		Date dNow = new Date();
 		SimpleDateFormat ft = new SimpleDateFormat("yyyy-MM-dd hh:mm:ss");
 
-		System.out.println("當前時間:" + ft.format(dNow));
 	}
 }
